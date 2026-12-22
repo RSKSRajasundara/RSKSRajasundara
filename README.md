@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/lavender-orbit.svg" alt="Kavithima Rajasundara — Lavender Orbit" width="100%" />
+  <img src="./assets/lavender-orbit.svg" alt="Kavithima Rajasundara " width="100%" />
 </p>
 
 <p align="center">
