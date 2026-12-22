@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 290" role="img" aria-labelledby="title desc">
+<title id="title">Kavithima Rajasundara</title>
+<desc id="desc">Purple lavender orbit banner, cybersecurity and automation.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0710"/><stop offset=".55" stop-color="#20112e"/><stop offset="1" stop-color="#100a1b"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#ad61ed" stop-opacity=".33"/><stop offset="1" stop-color="#ad61ed" stop-opacity="0"/></radialGradient>
+  <linearGradient id="name"><stop stop-color="#f5e6ff"/><stop offset="1" stop-color="#c58cff"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d1a5ff" stroke-opacity=".07"/></pattern>
+  <style>.twinkle{animation:twinkle 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}.slow{animation-delay:1.2s}@keyframes twinkle{from{opacity:.45}to{opacity:1}}@media(prefers-reduced-motion:reduce){.twinkle{animation:none}}</style>
+</defs>
+<rect x="1" y="1" width="1078" height="288" rx="23" fill="url(#bg)" stroke="#69458f" stroke-width="2"/>
+<rect x="2" y="2" width="1076" height="286" rx="22" fill="url(#grid)"/>
+<ellipse cx="880" cy="140" rx="195" ry="136" fill="url(#halo)"/>
+<g transform="translate(880 145)" fill="none">
+<circle r="86" stroke="#a978d4" stroke-opacity=".36"/>
+<ellipse rx="112" ry="42" transform="rotate(-30)" stroke="#e3b4ff" stroke-opacity=".7" stroke-width="1.5"/>
+<ellipse rx="112" ry="42" transform="rotate(38)" stroke="#bd79fa" stroke-opacity=".48" stroke-width="1.5"/>
+<circle r="52" fill="#241336" stroke="#d8b4fe" stroke-width="1.5"/>
+<path d="M0 -28L24 -17V3C24 18 12 27 0 32C-12 27 -24 18 -24 3V-17Z" stroke="#e9d5ff" stroke-width="2.7" stroke-linejoin="round"/>
+<path d="M-11 2 L-3 10 L12 -6" stroke="#d3a0ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="-100" cy="31" r="5" fill="#e6baff" class="twinkle"/>
+<circle cx="92" cy="48" r="4" fill="#c084fc" class="twinkle slow"/>
+</g>
+<g fill="#d8b4fe" class="twinkle">
+<path d="M738 46v-8h2v8h8v2h-8v8h-2v-8h-8v-2z"/>
+<path d="M1012 63v-6h2v6h6v2h-6v6h-2v-6h-6v-2z"/>
+<path d="M993 230v-7h2v7h7v2h-7v7h-2v-7h-7v-2z"/>
+<circle cx="690" cy="229" r="2"/><circle cx="1030" cy="124" r="2"/>
+</g>
+<g fill="#c084fc" opacity=".9" transform="translate(49 40)">
+<path d="M0 3h4V0h8v3h4V0h8v3h4v12h-4v4h-4v4h-4v4h-4v-4H8v-4H4v-4H0Z"/>
+</g>
+<text x="89" y="61" fill="#dab7fb" font-size="16" font-family="monospace" letter-spacing="3">LAVENDER ORBIT</text>
+<text x="48" y="137" fill="url(#name)" font-size="42" font-weight="700" font-family="Arial, sans-serif">Kavithima Rajasundara</text>
+<text x="50" y="176" fill="#ded0ef" font-family="monospace" font-size="16" letter-spacing=".4">BIT undergraduate · Cybersecurity &amp; automation</text>
+<path d="M50 203H654" stroke="#a56fce" stroke-opacity=".35"/>
+<text x="50" y="231" font-family="monospace" font-size="14" fill="#c5a3e8">NETWORK SECURITY / PYTHON / AI / CLOUD</text>
+</svg>
