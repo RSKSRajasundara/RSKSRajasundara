@@ -62,14 +62,9 @@ Hi, I'm **Kavithima Rajasundara**, a BIT undergraduate interested in cybersecuri
   <a href="https://github.com/RSKSRajasundara?tab=repositories"><img src="https://img.shields.io/badge/Repositories-A66DD4?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
-<h2>✦ Contribution snake</h2>
+<h2>✦ My Contribution snake</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RSKSRajasundara/RSKSRajasundara/output/github-snake-dark.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/RSKSRajasundara/RSKSRajasundara/output/github-snake.svg" width="100%" />
-  </picture>
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
