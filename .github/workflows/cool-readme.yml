@@ -1,15 +1,41 @@
-user: RSKSRajasundara
-show: [summary, languages, streaks, weekly]
-count:
-  private: false
-  orgs: false
-look:
-  style: oled
-  color: purple
-  background: "0b0710"
-  animations: true
-cards:
-  summary:
-    ring: percent
-  languages:
-    count: 6
+name: Update purple OLED cards
+
+on:
+  schedule:
+    - cron: '39 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: purple-oled-cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pedrocatalao/github-cool-readme@v1
+        with:
+          token: ${{ secrets.CARDS_TOKEN }}
+          output: ${{ runner.temp }}/cards
+
+      - name: Publish generated SVGs
+        run: |
+          if ! ls "$RUNNER_TEMP"/cards/*.svg >/dev/null 2>&1; then exit 1; fi
+          git fetch --quiet --depth 1 origin cards:refs/remotes/origin/cards 2>/dev/null || true
+          git switch --quiet --orphan cards
+          cp "$RUNNER_TEMP"/cards/*.svg .
+          git add -- *.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m 'Update purple OLED cards'
+          if git rev-parse --quiet --verify origin/cards >/dev/null && git diff --quiet origin/cards HEAD; then
+            exit 0
+          fi
+          git push --force origin cards
